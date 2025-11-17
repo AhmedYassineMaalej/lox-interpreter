@@ -1,0 +1,13 @@
+class Breakfast {
+    init(drink, food) {
+        this.drink = drink;
+        this.food = food;
+    }
+
+    eat() {
+        print this.drink + " with a side of " + this.food;
+    }
+}
+
+var tasty_breakfast = Breakfast("juice", "cheese");
+tasty_breakfast.eat();
